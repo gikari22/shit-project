@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-cinzel: "Cinzel", Georgia, serif;
+  --font-oswald: "Oswald", ui-sans-serif, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --font-ibm: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .paper-grain {
+    background-image:
+      radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0),
+      radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 0);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+  }
+}
+
+@keyframes shyt-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-shyt-marquee {
+  display: flex;
+  width: max-content;
+  animation: shyt-marquee 28s linear infinite;
+}
+
+.animate-shyt-marquee:hover {
+  animation-play-state: paused;
+}
